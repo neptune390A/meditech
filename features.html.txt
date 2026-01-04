@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Features</title>
+</head>
+
+<body>
+
+<h1>Features</h1>
+
+<ul>
+    <li>Hybrid WhatsApp and NFC check-in</li>
+    <li>Secure digital patient profiles</li>
+    <li>Automated insurance verification</li>
+    <li>Guided department assignment</li>
+    <li>Hospital system integration</li>
+</ul>
+
+<a href="index.html">← Back to Home</a>
+
+</body>
+</html>

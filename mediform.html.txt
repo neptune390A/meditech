@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>MediForm Pro</title>
+</head>
+
+<body>
+
+<h1>MediForm Pro</h1>
+
+<p>
+MediForm Pro is a hybrid hospital check-in and patient intake system
+that eliminates paperwork and reduces waiting times using WhatsApp
+and NFC technology.
+</p>
+
+<a href="index.html">← Back to Home</a>
+
+</body>
+</html>

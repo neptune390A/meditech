@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Why & How</title>
+</head>
+
+<body>
+
+<h1>Why & How</h1>
+
+<h2>Why</h2>
+<p>
+Hospitals face long queues, paperwork, and staff overload.
+MediForm Pro improves efficiency and patient experience.
+</p>
+
+<h2>How</h2>
+<p>
+Patients check in via WhatsApp or NFC cards.
+Verified data appears instantly at reception.
+</p>
+
+<a href="index.html">← Back to Home</a>
+
+</body>
+</html>
